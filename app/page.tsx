@@ -180,9 +180,9 @@ export default function Home() {
                 <a href="#compare" className={PRIMARY_BTN}>
                   See how it compares <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
-                <a href="/samples/civil-motion-with-exhibits.pdf" target="_blank" rel="noopener" className={GHOST_BTN}>
-                  Open a sample document
-                </a>
+                <Link href="/court-papers" className={GHOST_BTN}>
+                  See real court papers
+                </Link>
               </div>
               <p className={`mt-6 text-sm ${muted}`}>
                 From ${STARTER_PRICE_USD.toLocaleString("en-US")}, paid once ·{" "}
@@ -279,8 +279,8 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <a href="/samples/civil-research-report.pdf" target="_blank" rel="noopener" className={`${GHOST_BTN} mt-8`}>
-                Open a sample research report <ArrowRight className="h-4 w-4" aria-hidden />
+              <a href="/court-papers/spousal-maintenance-motion.pdf" target="_blank" rel="noopener" className={`${GHOST_BTN} mt-8`}>
+                Open a real motion <ArrowRight className="h-4 w-4" aria-hidden />
               </a>
             </div>
             <div className="min-w-0">

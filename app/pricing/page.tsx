@@ -90,7 +90,7 @@ const sections = [
   },
   {
     title: "Before you purchase.",
-    body: "Open the sample documents and watch the walkthrough video first. If you have questions about your computer, the features, or outside costs, reach us 24/7.",
+    body: "Look at the real court papers and watch the walkthrough video first. If you have questions about your computer, the features, or outside costs, reach us 24/7.",
   },
 ]
 
